@@ -1,0 +1,6 @@
+{
+  "name": "Blockforge 3D",
+  "description": "A simple 3D game editor with Blender-like environments, transform gizmos, and GDevelop-style visual event coding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
